@@ -1,0 +1,24 @@
+1. Problem Statement
+The current paradigm of ophthalmic residency training successfully tracks basic clinical and surgical volume, but fundamentally lacks a unified, real-time framework to capture, quantify, and incentivize holistic, multi-dimensional resident growth. The modern young ophthalmologist engages in complex academic output, peer collaboration, and grassroots innovation, yet there is no standardized infrastructure to map this "Academic Health" or cultivate a proactive scientific culture within residency programs.
+
+2. Lacunae in Existing Solutions
+Static & Archaic Tracking: Traditional surgical logbooks and static CVs are retrospective and siloed; they do not reflect a resident's real-time trajectory or day-to-day value creation.
+
+Lack of Gamified Incentive: Existing educational platforms fail to utilize behavioral drivers (gamification, reputation tiers) to encourage consistent participation in research or teaching.
+
+Absence of Verified Peer Validation: Current systems lack a mechanism for "Community Validation" (peer kudos, skill endorsements), missing the critical collaborative aspect of medical training.
+
+Fragmented Identity: There is no centralized hub that seamlessly bridges internal institutional achievements with global professional identifiers (ORCID, Google Scholar, LinkedIn).
+
+3. Proposed Solution: ResiTrend
+ResiTrend is a dynamic, cloud-powered Resident Performance Platform designed to revolutionize how ophthalmic residents build and showcase their professional identities.
+
+Multi-Dimensional Analytics: Features a 'Personal Analytics Radar' that quantifies growth across four key pillars: Academic, Instructional, Innovation, and Peer Kudos.
+
+Gamified Academic Health: Utilizes a progressive XP system and Reputation Rankings (e.g., Emerging to Established) to actively incentivize milestones like publishing, peer endorsement, and conceptualizing innovations.
+
+Robust Verification Ecosystem: Introduces a multi-tier 'Achievements Timeline' where milestones are distinctly categorized as Self-Declared, Community Validated, or Admin Verified, ensuring high fidelity and trust.
+
+Living CV Integration: Seamlessly aggregates external identifiers (ORCID) with internal institutional milestones, transforming a resident’s profile from a static document into a real-time, interactive professional portfolio.
+
+ResiTrend does not just track resident performance; it engineers a collaborative, highly-engaged scientific culture fit for the future of ophthalmology.

@@ -1,6 +1,8 @@
 {
-  "name": "ResiTrend",
-  "description": "Professional Identity, Recognition, Innovation & Legacy Platform for Medical Residents",
+  "name": "Remix: ResiTrend",
+  "description": "Professional Identity, Recognition, Innovation \u0026 Legacy Platform for the Advanced Eye Centre",
   "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
 }
